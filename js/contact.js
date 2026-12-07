@@ -50,7 +50,7 @@ if (contactForm) {
         }
       );
 
-      alert("Message sent successfully!");
+      alert("By Imran (Thank you🙂): Message sent successfully!");
       contactForm.reset();
 
     } catch (error) {
