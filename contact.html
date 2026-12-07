@@ -58,46 +58,42 @@
         </div>
       </div>
 
-      <form
-        class="card form"
-        id="contactForm"
-        action="https://formsubmit.co/emu772352@gmail.com"
-        method="POST"
-      >
-        <h3>Ask me Something for Salesforce</h3>
-        <input type="hidden" name="_subject" value="New portfolio enquiry">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_template" value="table">
+<form
+  class="card form"
+  id="contactForm"
+>
+  <h3>Ask me Something for Salesforce</h3>
 
-        <label for="visitorName">Your name</label>
-        <input
-          id="visitorName"
-          name="name"
-          autocomplete="name"
-          required
-          placeholder="Enter your name"
-        >
+  <label for="visitorName">Your name</label>
+  <input
+    id="visitorName"
+    name="name"
+    autocomplete="name"
+    required
+    placeholder="Enter your name"
+  >
 
-        <label for="visitorEmail">Your email</label>
-        <input
-          id="visitorEmail"
-          name="email"
-          type="email"
-          autocomplete="email"
-          required
-          placeholder="name@example.com"
-        >
+  <label for="visitorEmail">Your email</label>
+  <input
+    id="visitorEmail"
+    name="email"
+    type="email"
+    autocomplete="email"
+    required
+    placeholder="name@example.com"
+  >
 
-        <label for="visitorMessage">Message</label>
-        <textarea
-          id="visitorMessage"
-          name="message"
-          required
-          placeholder="Write your message..."
-        ></textarea>
+  <label for="visitorMessage">Message</label>
+  <textarea
+    id="visitorMessage"
+    name="message"
+    required
+    placeholder="Write your message..."
+  ></textarea>
 
-        <button class="btn primary" type="submit">Send Me ↗</button>
-      </form>
+  <button class="btn primary" type="submit">Send Me ↗</button>
+</form>
+
     </section>
   </main>
 
@@ -117,5 +113,7 @@
   <script src="js/profile.js"></script>
   <script src="js/script.js"></script>
   <script src="js/language-toggle.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+  <script type="module" src="js/contact.js"></script>
 </body>
 </html>
