@@ -50,8 +50,10 @@ if (contactForm) {
         }
       );
 
-      alert("By Imran (Thank you🙂): Message sent successfully!");
-      contactForm.reset();
+document.getElementById("successMessage").classList.add("show");      contactForm.reset();
+document.getElementById("closeSuccess").addEventListener("click", () => {
+  document.getElementById("successMessage").classList.remove("show");
+});
 
     } catch (error) {
       console.error("Contact Form Error:", error);

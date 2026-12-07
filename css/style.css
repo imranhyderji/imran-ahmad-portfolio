@@ -1669,3 +1669,25 @@ body:not(.welcome-page) {
     transition-duration: 0.01ms !important;
   }
 }
+.success-message {
+  display: none;
+  text-align: center;
+  padding: 25px;
+  margin-top: 20px;
+  border-radius: 15px;
+  background: #e8fff0;
+  color: #14532d;
+}
+
+.success-message.show {
+  display: block;
+}
+
+.success-message button {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  background: #14532d;
+  color: white;
+  cursor: pointer;
+}
